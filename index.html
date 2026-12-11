@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Forty &amp; Divine · Athens</title>
+<style>
+  :root{--ink:#332117;--sand:#f5e8d7;--gold:#dcc18a;--terracotta:#a85c48;--olive:#414633;--serif:Georgia,'Times New Roman',serif}
+  *{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--sand);font:1rem/1.65 system-ui,sans-serif}a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04}button,summary{cursor:pointer}a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+  .bar{position:absolute;z-index:1;top:0;width:100%;padding:1rem clamp(1rem,5vw,5rem);display:flex;justify-content:space-between;align-items:center;color:#fff4e3;border-bottom:1px solid #fff4e34c;gap:.5rem}.brand{font:italic 1.65rem var(--serif);text-decoration:none}.bar nav{display:flex;gap:clamp(.65rem,3vw,2rem);font-size:.77rem;align-items:center}.bar nav a{text-decoration:none;padding:.75rem 0}.bar nav a:hover{text-decoration:underline}
+  .hero{position:relative;display:grid;place-items:center;min-height: min(940px,100svh);padding:7rem 1rem 5.25rem;text-align:center;color:#fff4e3;isolation:isolate;background:#5c3025}.hero-photo,.hero::after{position:absolute;inset:0;z-index:-1}.hero-photo{object-position:center 55%}.hero::after{content:'';background:linear-gradient(180deg,#29150cdc,#391b10a6 45%,#38190dbb 80%,#331a10e8)}.hero-copy{max-width:62rem}.eyebrow{font-size:.71rem;font-weight:650;letter-spacing:.23em;text-transform:uppercase}.hero .eyebrow,.dates{color:#f5dca9}.hero h1{font-size:clamp(3.9rem,11vw,10rem);letter-spacing:-.08em;margin:.22em 0 .11em}.hero h1 i{font-weight:400;color:#f0d7a4}.subtitle{font:italic clamp(1.05rem,3vw,1.6rem) var(--serif)}.dates{font-size:.82rem;margin-top:1.2rem;letter-spacing:.13em}.tagline{font:clamp(1.35rem,4vw,2rem) var(--serif);margin-top:1.7rem}.aside{font-size:.9rem;margin-top:.4rem}.buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:.7rem;margin:1.65rem 0 1.5rem}.button{display:inline-block;padding:.75rem 1.15rem;border:1px solid currentColor;text-decoration:none;font-size:.81rem;border-radius:99px;font-weight:650}.button.gold{background:var(--gold);color:#322016;border-color:var(--gold)}.button:hover{box-shadow:0 0 0 2px currentColor}.countdown{display:flex;justify-content:center;gap:1.2rem;text-transform:uppercase;font-size:.55rem;letter-spacing:.13em;color:#fff1d7}.countdown b{display:block;font:1.4rem var(--serif);color:var(--gold)}.star{position:absolute;left:var(--x);top:var(--y);font-size:var(--s);color:#ffe5af;animation:twinkle 5s ease-in-out infinite alternate;animation-delay:var(--d);pointer-events:none}@keyframes twinkle{from{opacity:.34;transform:scale(.8)}to{opacity:.95;transform:scale(1.12)}}
+  .band{text-align:center;background:#e8cdb5;padding:1rem;color:#502b21;font:italic 1.05rem var(--serif)}.wrap{width:min(1100px,calc(100% - 2rem));margin:auto}.section{padding:clamp(3.5rem,9vw,8rem) 0}.section h2{font-size:clamp(2.5rem,7vw,5.25rem);letter-spacing:-.055em;margin:.27em 0 .42em}.letter{display:grid;grid-template-columns:1fr 1.15fr;align-items:start;gap:clamp(2rem,7vw,7rem)}.image-arch{margin:0;aspect-ratio:3/4;border-radius:50% 50% 2px 2px / 36% 36% 2px 2px;overflow:hidden;background:#d4a591}.letter p+p{margin-top:.8em}.letter .signature{font:italic 2.45rem var(--serif);color:#824337}.image-note{font-size:.74rem;margin-top:.65rem}
+  .experience{background:#713e31;color:#fff0dd}.experience header{text-align:center;margin-bottom:3.5rem}.feature{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:clamp(1rem,5vw,4.5rem);margin-block:2rem 5rem}.feature:last-child{margin-bottom:0}.feature:nth-of-type(even){grid-template-columns:1fr 1.2fr}.feature:nth-of-type(even) figure{order:2}.feature figure{margin:0;aspect-ratio:4/3;overflow:hidden;border-radius:45% 45% 1rem 1rem / 27% 27% 1rem 1rem;background:#b67c65}.feature:nth-of-type(even) figure{border-radius:1rem 1rem 45% 45% / 1rem 1rem 27% 27%}.feature h3{font-size:clamp(2rem,5vw,4.1rem);margin:.35em 0}.feature .eyebrow{color:#f5dca9}
+  .trip-rules{background:radial-gradient(ellipse at 12% 5%,#f6dfc9,transparent 58%),#e3b8a9;color:#43251d}
+  .rules-masthead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.25rem 3rem;margin-bottom:clamp(1.6rem,4vw,2.8rem)}
+  .rules-masthead h2{margin-bottom:.22em}.rules-deck{font:italic clamp(1.1rem,2.8vw,1.5rem)/1.35 var(--serif)}
+  .rules-stamp{flex:none;padding:.55rem 1rem;border:1px solid #884b3a;border-radius:50%;color:#783e30;text-align:center;font:italic 1.1rem/1.15 var(--serif);transform:rotate(-8deg)}
+  .rules-stamp span{display:block;color:#80542d;font-size:.8rem;letter-spacing:.35em}
+  .rule-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.5rem,6vw,5rem);margin:0;padding:0;list-style:none;counter-reset:trip-rule}
+  .trip-rule{display:grid;grid-template-columns:auto minmax(0,1fr);align-content:start;gap:0 clamp(.85rem,2vw,1.5rem);padding:clamp(1rem,3vw,1.65rem) 0;border-top:1px solid #875a4a65;counter-increment:trip-rule;overflow-wrap:anywhere}
+  .rule-number{grid-row:span 2;color:#854a39;font:clamp(1.8rem,4vw,3rem)/1 var(--serif);font-variant-numeric:tabular-nums}
+  .rule-number::before{content:counter(trip-rule,decimal-leading-zero)}.trip-rule h3{font-size:clamp(1.3rem,3vw,1.75rem);line-height:1.15}.trip-rule p{margin-top:.36rem}
+  .chapter li p span{font:inherit}
+  .experience-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem 2rem;max-width:49rem;margin:1.8rem auto 0;padding:1.1rem 0 0;border-top:1px solid #dcc18a80;text-align:left}
+  .experience-values dt{font:italic 1.65rem var(--serif);color:#f5dca9}.experience-values dd{margin:.35rem 0 0}
+  @media(max-width:680px){.rule-list,.experience-values{grid-template-columns:1fr}.rules-stamp{margin-left:auto}}
+  .programme{background:#efe1ca}.programme header,.stays header{margin-bottom:2rem}.programme-priority{margin-top:1rem;padding:1rem 1.15rem;border-left:3px solid #a85c48;background:#a85c4810;font:italic 1.2rem/1.5 var(--serif)}.chapter{border-top:1px solid #ad8b70;padding:.8rem 0}.chapter:last-child{border-bottom:1px solid #ad8b70}.chapter summary{display:grid;grid-template-columns:2.1rem 1fr auto;align-items:center;gap:.8rem;padding:.65rem 0;list-style:none}.chapter summary::-webkit-details-marker{display:none}.chapter summary::after{content:'+';font-size:1.5rem}.chapter[open] summary::after{content:'−'}.chapter summary b{font:clamp(1.4rem,4vw,2.4rem) var(--serif)}.chapter summary small{display:block;font-size:.75rem;margin-top:.4rem}.chapter ul{list-style:none;padding:0 0 0 2.9rem;margin:0 0 .8rem}.chapter li{display:grid;grid-template-columns:minmax(5.5rem,7rem) 1fr;gap:1rem;padding:.65rem 0;border-top:1px solid #ad8b704f}.chapter time,.chapter li span{font-size:.77rem;font-weight:650}.chapter li p{line-height:1.45}.stays{background:var(--olive);color:#fff4e5}.hotel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}.hotel-grid article{border-top:1px solid #f4e3b070;padding-top:1.15rem}.hotel-grid h3{font-size:1.75rem;margin:.5rem 0}.hotel-grid .eyebrow{color:#f5dca9}.invitation{text-align:center}.invitation .wrap{max-width:36rem}.envelope summary{display:block;max-width:24rem;margin:1.5rem auto 1rem;padding:2.85rem 1rem;border-radius:.2rem;background:linear-gradient(166deg,#eacb8d 50%,transparent 50.3%),linear-gradient(194deg,#e3bd78 50%,#f0d19a 50.3%);border:1px solid #ad7841;color:#4f291c;font:italic 1.4rem var(--serif);list-style:none;box-shadow:0 10px 24px #703a2c25}.envelope summary::-webkit-details-marker{display:none}.envelope summary span{display:block;color:#713529;margin-bottom:.4rem;font-size:1.9rem}.envelope[open] .invite-note{animation:unfold .55s ease-out both}@keyframes unfold{from{opacity:0;transform:translateY(-.75rem)}to{opacity:1;transform:none}}.invite-note{background:#fff5e3;border:1px solid #bd936e;padding:1.55rem;margin:auto;max-width:24rem}.invite-note h3{font-size:1.85rem;margin:.4rem 0 .7rem}.preview-label{font-size:.78rem;margin-top:1rem}footer{background:#362018;color:#f6e5cf;text-align:center;padding:2.5rem 1rem}footer p:first-child{font:italic 1.6rem var(--serif)}footer small{display:block;margin-top:.6rem}footer a{color:var(--gold)}
+  .hotel-link{display:inline-flex;align-items:center;min-height:44px;margin-top:.35rem;color:#f5dca9;text-underline-offset:.2em}.hotel-interest{margin-top:.7rem}.hotel-interest label{display:flex;align-items:center;gap:.65rem;min-height:44px;padding:.55rem .75rem;border:1px solid #f4e3b070;border-radius:.5rem;cursor:pointer;font-size:.92rem}.hotel-interest input{flex:none;width:1.15rem;height:1.15rem;margin:0;accent-color:var(--gold)}.hotel-interest input:focus-visible{outline:2px solid #fff4e5;outline-offset:3px}.hotel-interest label:has(input:checked){border-color:var(--gold);background:#fff4e51a}.hotel-interest-note{font-size:.77rem;margin-top:.45rem}.hotel-interest-message{display:none;margin-top:.55rem;padding:.7rem .75rem;background:#fff4e51a;border-radius:.5rem;font-size:.88rem}.hotel-interest:has(input:checked) .hotel-interest-message{display:block}
+  .bar nav{flex-wrap:wrap;justify-content:flex-end;row-gap:0}.chalkboard{background:#e8cdb5}.chalkboard header{max-width:39rem;margin-bottom:1.8rem}.chalk-surface{padding:clamp(1.05rem,4vw,2.4rem);border:6px solid #765747;border-radius:.4rem;background:radial-gradient(ellipse at 20% 8%,#494e40,#272d27 70%);box-shadow:inset 0 0 36px #161912,0 6px 16px #50382126;color:#fff4e3}.chalk-layout{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,6vw,4rem)}.chalk-surface .eyebrow{color:#f5dca9}.chalk-notes{margin:.65rem 0 0;padding:0;list-style:none}.chalk-notes li{padding:.75rem 0;border-bottom:1px dashed #fff4e350;overflow-wrap:anywhere;white-space:pre-wrap;font:italic clamp(1.15rem,3vw,1.55rem)/1.4 var(--serif)}.chalk-notes small{display:block;font:normal .72rem/1.5 system-ui,sans-serif;color:#f5dca9}.chalk-form label{display:block;font-weight:650;margin-bottom:.5rem}.chalk-form textarea{display:block;width:100%;min-height:6rem;resize:vertical;border:1px solid #fff4e376;border-radius:.3rem;padding:.65rem;background:#20261f;color:inherit;font:inherit}.chalk-form textarea:focus-visible,.chalk-form button:focus-visible{outline:2px solid #fff4e5;outline-offset:3px}.chalk-hint{margin:.55rem 0 .85rem;font-size:.78rem;color:#f5e1c4}.chalk-status{margin-top:.45rem;font-size:.85rem;color:#fff4e3}
+  @media(max-width:680px){.chalk-layout{grid-template-columns:1fr}}
+  .stays header p+p{margin-top:.65rem}.feature .museum-photo{aspect-ratio:4/4.5;background:#4d2d23}.museum-photo img{object-fit:contain}.photo-credits{margin:.65rem auto 0;max-width:45rem;font-size:.78rem}.photo-credits summary{width:fit-content;margin:auto;padding:.45rem}.photo-credits ul{list-style:none;padding:0}
+  .programme .button{margin-top:1rem}.tour-signup{display:inline-flex;align-items:center;min-height:44px;font-weight:650;font-size:.88rem;text-underline-offset:.2em}
+  .rsvp{background:#e8cdb5}.rsvp .wrap{max-width:42rem}.rsvp header{margin-bottom:1.55rem}.rsvp form,.rsvp-draft{padding:clamp(1rem,4vw,2rem);background:#fff5e3;border:1px solid #bd936e;border-radius:.5rem}.rsvp label{display:block;font-weight:650;margin-bottom:.3rem}.rsvp input,.rsvp select,.rsvp textarea{display:block;width:100%;min-height:44px;padding:.55rem .65rem;background:#fffaf0;color:var(--ink);border:1px solid #9c775f;border-radius:.3rem;font:inherit}.rsvp input{margin-bottom:.8rem}.rsvp fieldset{margin:1.2rem 0 0;padding:0;border:0;min-width:0}.rsvp legend{padding:0;margin-bottom:.55rem;font:italic 1.15rem var(--serif)}.rsvp-options{display:grid;gap:.8rem}.rsvp small{display:block;margin-top:.4rem}.rsvp button,.rsvp-draft .button{margin-top:1rem}.rsvp-draft{margin-top:1rem}.rsvp-draft textarea{margin-top:.55rem;resize:vertical}.rsvp input:focus-visible,.rsvp select:focus-visible,.rsvp textarea:focus-visible,.rsvp button:focus-visible{outline:2px solid #713e31;outline-offset:3px}
+  @media(max-width:680px){.hero{min-height:100svh}.hero h1{font-size:clamp(3.45rem,14vw,6rem)}.bar nav a:first-child{display:none}.letter,.feature,.feature:nth-of-type(even),.hotel-grid{grid-template-columns:1fr}.letter figure{max-width:65%;margin:auto}.feature:nth-of-type(even) figure{order:0}.feature{margin-bottom:3rem}.chapter ul{padding-left:0}.chapter li{gap:.65rem}.chapter summary{gap:.5rem}}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+</style>
+</head>
+<body>
+<header class="bar" style="justify-content:flex-end"><nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#trip-rules">Trip rules</a><a href="#programme">Programme</a><a href="#stay">Stay</a><a href="#chalkboard">Chalkboard</a></nav></header>
+<main>
+<section class="hero" id="home">
+  <img class="hero-photo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Acropolis_of_Athens_at_dusk.jpg/1280px-Acropolis_of_Athens_at_dusk.jpg" alt="The Acropolis and Athens at dusk, seen from Mount Lycabettus">
+  <span class="star" aria-hidden="true" style="--x:13%;--y:31%;--s:1.5rem;--d:-2s">✦</span><span class="star" aria-hidden="true" style="--x:81%;--y:21%;--s:.8rem;--d:-3s">✧</span><span class="star" aria-hidden="true" style="--x:89%;--y:58%;--s:1.5rem;--d:-1s">✦</span><span class="star" aria-hidden="true" style="--x:18%;--y:74%;--s:.8rem;--d:-4s">✧</span>
+  <div class="hero-copy"><p class="eyebrow" data-editorial="Hero: Event label">Sara's Destination 40</p><h1>Forty <i>&amp;</i> Divine</h1><p class="subtitle" data-editorial="Hero: Subtitle">The Birthday Escape — Edition I</p><p class="dates">Athens · 21–23 January 2027 · Departures 24 January</p><p class="tagline">Wild. Wise. Divine.</p><p class="aside" data-editorial="Hero: Countdown caption">Forty is coming. Apparently, it’s non-negotiable.</p><div class="buttons"><a class="button gold" href="#experience" data-editorial="Hero: Experience button">Discover the escape ↓</a><a class="button" href="#invitation" data-editorial="Hero: Invitation button">My invitation</a></div>
+  <div class="countdown" aria-label="Countdown to Athens"><span><b id="days">—</b>Days</span><span><b id="hours">—</b>Hours</span><span><b id="minutes">—</b>Minutes</span></div></div>
+</section>
+<p class="band" data-editorial="Hero: Editorial strapline">Three nights. Beautiful people. Ancient gods. Questionable dance moves.</p>
+<section class="section" id="welcome"><div class="wrap letter">
+  <div><figure class="image-arch"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Athens%2C_Anafiotika_09.JPG/960px-Athens%2C_Anafiotika_09.JPG" alt="The Anafiotika neighbourhood in Athens"></figure><p class="image-note">Anafiotika, Athens · time for a photo stop</p></div>
+  <div><p class="eyebrow">A note from Sara</p><h2 data-editorial="Welcome: Heading">I’m taking forty abroad.</h2>
+    <p data-editorial="Welcome: First paragraph">Thank you for making the trip to Athens. I wanted friends from different parts of my life around one table. Some of you haven’t met yet. That’s what introductions are for, not icebreakers.</p>
+    <p data-editorial="Welcome: Second paragraph">I’m delighted we get to celebrate together, but this is your holiday too. Come and go as you please. I’ll be the one pretending to understand the wine list.</p>
+    <p data-editorial="Welcome: Sign-off">With love,</p><p class="signature">Sara</p>
+  </div>
+</div></section>
+<section class="section trip-rules" id="trip-rules" aria-labelledby="rules-title"><div class="wrap">
+  <header class="rules-masthead">
+    <div><p class="eyebrow">Field notes · Athens, Greece</p><h2 id="rules-title" data-editorial="Trip rules: Heading">The Rules of the Trip</h2><p class="rules-deck" data-editorial="Trip rules: Subtitle">Because every respectable escape needs a few very unofficial rules.</p></div>
+    <p class="rules-stamp"><span aria-hidden="true">✦ ✧ ✦</span>Highly unofficial</p>
+  </header>
+  <ol class="rule-list" role="list">
+    <li class="trip-rule"><span class="rule-number" aria-hidden="true"></span><h3>Your holiday, your rules.</h3><p>It’s my birthday, but I’m not the cruise director.</p></li>
+    <li class="trip-rule"><span class="rule-number" aria-hidden="true"></span><h3>The programme is not a contract.</h3><p>It’s à la carte. Order what you fancy.</p></li>
+    <li class="trip-rule"><span class="rule-number" aria-hidden="true"></span><h3>No explanations required.</h3><p>Disappeared into a bookshop for two hours? Sounds like an excellent afternoon.</p></li>
+    <li class="trip-rule"><span class="rule-number" aria-hidden="true"></span><h3>Leave Monday at home.</h3><p>Your responsibilities know where you live. They’ll find you.</p></li>
+    <li class="trip-rule"><span class="rule-number" aria-hidden="true"></span><h3>Dress for yourself.</h3><p>Sequins and sensible shoes are not mutually exclusive.</p></li>
+    <li class="trip-rule"><span class="rule-number" aria-hidden="true"></span><h3>No assigned friendships.</h3><p>Some of us are meeting for the first time. No icebreakers. Just pass the bread.</p></li>
+    <li class="trip-rule"><span class="rule-number" aria-hidden="true"></span><h3>Naps count as plans.</h3><p>If anyone asks, you have a private appointment with the hotel pillows.</p></li>
+    <li class="trip-rule"><span class="rule-number" aria-hidden="true"></span><h3>Dance like you’re twenty.</h3><p>Recover like you’re forty.</p></li>
+    <li class="trip-rule"><span class="rule-number" aria-hidden="true"></span><h3>Take the last piece.</h3><p>The last piece of spanakopita is not a test of character. Just eat it.</p></li>
+    <li class="trip-rule"><span class="rule-number" aria-hidden="true"></span><h3>Have fun.</h3><p>Enforcement is unlikely. I’ll be on the dance floor.</p></li>
+  </ol>
+</div></section>
+<section class="experience section" id="experience"><div class="wrap">
+  <header><p class="eyebrow">The Experience · Athens, Greece</p><h2>Wild. Wise. Divine.</h2><p data-editorial="Experience: Introduction">Sophisticated setting. Unserious attitude.</p>
+    <dl class="experience-values">
+      <div><dt>Wild.</dt><dd data-editorial="Experience: Wild">“One more song” is rarely a reliable estimate.</dd></div>
+      <div><dt>Wise.</dt><dd data-editorial="Experience: Wise">Book the late breakfast.</dd></div>
+      <div><dt>Divine.</dt><dd data-editorial="Experience: Divine">A table full of friends. Good lighting helps.</dd></div>
+    </dl>
+  </header>
+  <article class="feature"><figure><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Greece_Food_Horiatiki.JPG/960px-Greece_Food_Horiatiki.JPG" alt="Village-style Greek salad with feta, olives and tomatoes on a taverna table"></figure><div><p class="eyebrow">01 · After dark</p><h3 data-editorial="Celebrating: Heading">The Art of Celebrating</h3><p data-editorial="Celebrating: Description">Bubbles, long dinners and a little glamour. I plan to dance like it’s 2003. My knees have not been consulted.</p></div></article>
+  <article class="feature"><figure class="museum-photo"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NAMA_Ath%C3%A9na_Varvakeion.jpg/330px-NAMA_Ath%C3%A9na_Varvakeion.jpg" alt="The Varvakeion Athena, a marble statue of the goddess Athena in Athens"></figure><div><p class="eyebrow">02 · In your own time</p><h3 data-editorial="Slow mornings: Heading">The Art of Being</h3><p data-editorial="Slow mornings: Description">A long coffee, a late breakfast, a hammam if we can book it. Nobody needs to earn a lie-in.</p></div></article>
+  <article class="feature"><figure><img loading="lazy" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&amp;fit=crop&amp;w=1100&amp;q=80" alt=""></figure><div><p class="eyebrow">03 · In good company</p><h3 data-editorial="Good company: Heading">The Art of Living</h3><p data-editorial="Good company: Description">A good table does most of the work. Pull up a chair, order something to share and see where the conversation goes.</p></div></article>
+</div></section>
+<section class="section programme" id="programme"><div class="wrap">
+  <header><p class="eyebrow">The Programme · Athens local time</p><h2 data-editorial="Programme: Heading">A plan, not a contract.</h2><p>Three days in Athens, with departures on 24 January. Some venues and bookings are still to be confirmed.</p><p class="programme-priority" data-editorial="Programme: Sara’s note">I’d especially love to see you at the welcome aperitivo and Friday’s birthday dinner. Beyond that, take Athens at your own pace.</p><a class="button gold" href="#rsvp">RSVP by 20 December</a></header>
+  <details class="chapter" open><summary><span>I</span><div><b data-editorial="Programme: Thursday title">First Drinks</b><small>Thursday, 21 January · Arrivals &amp; rooftop aperitivo</small></div></summary><ul><li><span>All day</span><p>Arrivals and hotel check-in</p></li><li><time>16:30</time><p><span data-editorial="Programme: Aperitivo invitation">Welcome rooftop aperitivo with a view. ✨ My treat! ✨ I’d really love you to join me.</span><br><small>Location to be revealed</small></p></li><li><span>Evening</span><p data-editorial="Programme: Thursday evening">Free evening. Find dinner, find a bar, or find your pillow.</p></li></ul></details>
+  <details class="chapter"><summary><span>II</span><div><b data-editorial="Programme: Friday title">Birthday Night</b><small>Friday, 22 January · Acropolis by day, sparkle by night</small></div></summary><ul><li><span>Morning</span><div><p>Guided Athens city tour, including the Acropolis. If enough of us are interested and a guide is available, I’ll book one for the group.</p><a class="tour-signup" href="#rsvp">Sign up for the guided tour ↓</a></div></li><li><span>Lunch</span><p>Traditional Greek lunch</p></li><li><span>Afternoon</span><p data-editorial="Programme: Friday afternoon">Explore Anafiotika, then take time to get ready.</p></li><li><time>20:00</time><p>Birthday dinner · Venue to be revealed soon · Hosted by Sara<br><span data-editorial="Programme: Dinner dress code">Dress code: elegant with a touch of sparkle. Wear whatever makes you feel fabulous.</span></p></li><li><span>After dinner</span><p data-editorial="Programme: Dancing">Dancing · Preferably ’90s and ’00s. Forty going on twenty. Recovery time may vary.</p></li></ul></details>
+  <details class="chapter"><summary><span>III</span><div><b data-editorial="Programme: Saturday title">A Slow Saturday</b><small>Saturday, 23 January · No prizes for getting up early</small></div></summary><ul><li><span>Morning</span><p data-editorial="Programme: Saturday morning">Yoga, a run, a walk or a lie-in. The lie-in is a strong contender.</p></li><li><span>Late morning</span><p>Brunch · Greek coffee fortune-reading is tentative</p></li><li><time>16:00</time><p>Hammam ritual · Booking and payment arrangements to be confirmed</p></li><li><span>Evening</span><p>Farewell mezze dinner · Hosted by Sara</p></li></ul></details>
+  <details class="chapter"><summary><span>IV</span><div><b data-editorial="Programme: Sunday title">One Last Coffee</b><small>Sunday, 24 January · Departures</small></div></summary><ul><li><span>Morning</span><p>Goodbye coffee or breakfast, followed by an optional walk</p></li><li><span>All day</span><p>Departures at your own pace</p></li></ul></details>
+</div></section>
+<section class="section stays" id="stay"><div class="wrap"><header><p class="eyebrow">Where We Stay</p><h2 data-editorial="Stay: Heading">Beauty sleep is a strategic investment.</h2><p data-editorial="Stay: Introduction">I’ve listed two hotels near KUKA as suggestions, but stay wherever suits you best. Book a room to yourself or share with a friend if you’d like.</p><p>No rooms or group rates have been confirmed.</p></header><div class="hotel-grid">
+  <article>
+    <p class="eyebrow">Planned birthday HQ</p><h3>KUKA Luxury Living</h3>
+    <p>I plan to stay here and have asked for a group discount. Neither the rooms nor the discount are confirmed yet. Let me know if you'd like to stay here too!</p>
+    <a class="hotel-link" href="https://kukaathens.com/" aria-label="Visit the KUKA Luxury Living website">Visit hotel website <span aria-hidden="true">&nbsp;↗</span></a>
+    <div class="hotel-interest">
+      <label><input type="checkbox" aria-describedby="kuka-interest-note"> I'm interested in staying at KUKA</label>
+      <p class="hotel-interest-note" id="kuka-interest-note">This preview doesn't save or send your choice. To let me know, reply to me on WhatsApp.</p>
+      <p class="hotel-interest-message">Suggested reply: “Hi Sara! I'd love to stay at KUKA. Please keep me posted on the group rate!”</p>
+    </div>
+  </article>
+  <article><p class="eyebrow">On the shortlist</p><h3>11 Enteka Acropolis Suites</h3><p>Prices, walking distance and availability are still to be verified.</p><a class="hotel-link" href="https://acropoli11suites.com/" aria-label="Visit the 11 Enteka Acropolis Suites website">Visit hotel website <span aria-hidden="true">&nbsp;↗</span></a></article>
+  <article><p class="eyebrow">On the shortlist</p><h3>Acropolis Select Hotel</h3><p>Prices, walking distance and availability are still to be verified.</p><a class="hotel-link" href="https://www.acropoliselect.gr/" aria-label="Visit the Acropolis Select Hotel website">Visit hotel website <span aria-hidden="true">&nbsp;↗</span></a></article>
+</div></div></section>
+<section class="section chalkboard" id="chalkboard">
+  <div class="wrap">
+    <header><p class="eyebrow">The Chalkboard</p><h2 data-editorial="Chalkboard: Heading">Leave a little chalk dust.</h2><p data-editorial="Chalkboard: Introduction">A song for the dance floor, a place worth visiting, an idea, or just a hello. No names needed. Excellent gossip about Athens is welcome.</p></header>
+    <div class="chalk-surface chalk-layout">
+      <div>
+        <p class="eyebrow" id="chalk-notes-title"><span aria-hidden="true">✦</span> Notes from the Goddesses</p>
+        <ul class="chalk-notes" id="chalk-notes" aria-labelledby="chalk-notes-title"></ul>
+        <p class="chalk-hint" id="chalk-empty">No notes yet. Be the first to leave a little love.</p>
+      </div>
+      <form class="chalk-form" id="chalk-form" method="dialog">
+        <label for="chalk-note">Leave a note</label>
+        <textarea id="chalk-note" rows="3" maxlength="240" required aria-describedby="chalk-hint" placeholder="A song, a place to visit, an activity idea, or an “I love you” — it’s all welcome."></textarea>
+        <p class="chalk-hint" id="chalk-hint">Up to 240 characters. Notes stay saved in this browser; connecting the shared guest site will let everyone see them.</p>
+        <button class="button gold" type="submit">Leave it on the board</button>
+        <p class="chalk-status" id="chalk-status" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="section invitation" id="invitation"><div class="wrap"><p class="eyebrow">Invitation · Design preview</p><h2 data-editorial="Invitation: Heading">You’ve got mail. The good kind.</h2><details class="envelope"><summary><span aria-hidden="true">✦</span>Open your sample invitation</summary><div class="invite-note"><p class="eyebrow">Athens · 21–23 January 2027 · Departures 24 January</p><h3>Dear Alex,</h3><p data-editorial="Invitation: Sample message">You’re invited to Forty &amp; Divine. Pack something comfortable, something fabulous and something you absolutely don’t need.</p><p class="preview-label"><a href="#rsvp">RSVP by 20 December 2026</a></p></div></details><p class="preview-label">Alex is a fictional guest.</p></div></section>
+<section class="section rsvp" id="rsvp">
+  <div class="wrap">
+    <header>
+      <p class="eyebrow">RSVP · By <time datetime="2026-12-20">20 December 2026</time></p>
+      <h2 data-editorial="RSVP: Heading">Will I see you in Athens?</h2>
+      <p>Please let me know by <strong>20 December</strong> so I can give the venues, restaurant and activity organisers a headcount.</p>
+    </header>
+    <form id="rsvp-form" method="dialog">
+      <label for="rsvp-name">Your name</label>
+      <input id="rsvp-name" type="text" autocomplete="name" maxlength="80" required>
+      <label for="rsvp-attendance">Are you coming to Athens?</label>
+      <select id="rsvp-attendance" name="attendance" required>
+        <option value="" selected disabled>Choose your reply</option>
+        <option value="yes">Yes, I’ll be there</option>
+        <option value="no">No, I can’t make it</option>
+        <option value="maybe">I’m still working it out</option>
+      </select>
+      <fieldset id="rsvp-plans" hidden disabled>
+        <legend>What are you planning to join?</legend>
+        <div class="rsvp-options">
+          <div>
+            <label for="rsvp-aperitivo">Thursday · 16:30 welcome aperitivo</label>
+            <select id="rsvp-aperitivo" name="aperitivo">
+              <option value="">Not answered</option><option value="Yes">Yes, count me in</option><option value="No">No, I can’t make it</option><option value="Maybe">Maybe</option>
+            </select>
+          </div>
+          <div>
+            <label for="rsvp-dinner">Friday · 20:00 birthday dinner</label>
+            <select id="rsvp-dinner" name="dinner">
+              <option value="">Not answered</option><option value="Yes">Yes, count me in</option><option value="No">No, I can’t make it</option><option value="Maybe">Maybe</option>
+            </select>
+          </div>
+          <div>
+            <label for="rsvp-tour">Friday morning · Guided Athens city tour</label>
+            <select id="rsvp-tour" name="tour" aria-describedby="rsvp-tour-note">
+              <option value="">Not answered</option><option value="Yes, if the tour goes ahead">Yes, count me in if it goes ahead</option><option value="No">No, not this time</option><option value="Maybe">Maybe</option>
+            </select>
+            <small id="rsvp-tour-note">This lets me count interest before booking a group guide. The tour isn’t confirmed yet.</small>
+          </div>
+        </div>
+      </fieldset>
+      <button class="button gold" type="submit">Prepare my RSVP</button>
+      <small>This preview doesn’t store responses. You’ll send your reply to Sara on WhatsApp.</small>
+    </form>
+    <div class="rsvp-draft" id="rsvp-draft" hidden>
+      <label for="rsvp-message">Your WhatsApp message</label>
+      <textarea id="rsvp-message" rows="5" readonly></textarea>
+      <small>Open WhatsApp and choose your conversation with Sara, or copy this into your existing chat. Nothing is sent automatically.</small>
+      <a class="button gold" id="rsvp-whatsapp" href="https://wa.me/">Open WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><p data-editorial="Footer: Closing line">Here’s to a life that doesn’t need a special occasion.</p><p class="aside">Wild. Wise. Divine.</p><small>Forty &amp; Divine · Edition I · Guest preview</small>
+  <details class="photo-credits"><summary>Photo credits</summary><ul>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Acropolis_of_Athens_at_dusk.jpg">Acropolis at dusk</a> by Stymphal</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Athens,_Anafiotika_09.JPG">Anafiotika</a> by Palickap</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Greece_Food_Horiatiki.JPG">Greek salad</a> by Jpatokal</li>
+    <li>The three photos above are <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> and cropped in the layout.</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:NAMA_Ath%C3%A9na_Varvakeion.jpg">Varvakeion Athena</a> by Marsyas, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+    <li>Friendship photo via <a href="https://unsplash.com/license">Unsplash</a>.</li>
+  </ul></details>
+</footer>
+<script>
+  const start = Date.parse('2027-01-21T00:00:00+02:00');
+  const update = () => {
+    const minutes = Math.max(0, Math.floor((start - Date.now()) / 60000));
+    document.getElementById('days').textContent = Math.floor(minutes / 1440);
+    document.getElementById('hours').textContent = String(Math.floor(minutes / 60) % 24).padStart(2, '0');
+    document.getElementById('minutes').textContent = String(minutes % 60).padStart(2, '0');
+  };
+  update();
+  setInterval(update, 1000);
+
+  const rsvpForm = document.getElementById('rsvp-form');
+  const rsvpName = document.getElementById('rsvp-name');
+  const rsvpAttendance = document.getElementById('rsvp-attendance');
+  const rsvpPlans = document.getElementById('rsvp-plans');
+  const rsvpDraft = document.getElementById('rsvp-draft');
+  const rsvpMessage = document.getElementById('rsvp-message');
+  const updateRsvpPlans = () => {
+    const showPlans = rsvpAttendance.value === 'yes' || rsvpAttendance.value === 'maybe';
+    rsvpPlans.hidden = !showPlans;
+    rsvpPlans.disabled = !showPlans;
+    rsvpDraft.hidden = true;
+  };
+  updateRsvpPlans();
+  rsvpForm.addEventListener('change', updateRsvpPlans);
+  rsvpName.addEventListener('input', () => {
+    rsvpName.setCustomValidity('');
+    rsvpDraft.hidden = true;
+  });
+  rsvpForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const guestName = rsvpName.value.trim();
+    if (!guestName) {
+      rsvpName.setCustomValidity('Please enter your name.');
+      rsvpName.reportValidity();
+      return;
+    }
+    const answers = new FormData(rsvpForm);
+    const reply = {
+      yes: 'I’ll be in Athens for Forty & Divine!',
+      no: 'I’m sorry I won’t be able to make it to Athens.',
+      maybe: 'I’m still working out whether I can make it to Athens for Forty & Divine.'
+    }[rsvpAttendance.value];
+    if (!reply) return;
+    const message = [`Hi Sara! It’s ${guestName}. ${reply}`];
+    for (const [name, label] of [
+      ['aperitivo', 'Thursday welcome aperitivo'],
+      ['dinner', 'Friday birthday dinner'],
+      ['tour', 'Friday guided city tour']
+    ]) {
+      const answer = answers.get(name);
+      if (answer) message.push(`${label}: ${answer}`);
+    }
+    rsvpMessage.value = message.join('\n');
+    document.getElementById('rsvp-whatsapp').href = `https://wa.me/?text=${encodeURIComponent(rsvpMessage.value)}`;
+    rsvpDraft.hidden = false;
+    rsvpMessage.focus();
+  });
+
+  const chalkForm = document.getElementById('chalk-form');
+  const chalkNote = document.getElementById('chalk-note');
+  const chalkStatus = document.getElementById('chalk-status');
+  const chalkNotes = document.getElementById('chalk-notes');
+  const chalkEmpty = document.getElementById('chalk-empty');
+  const chalkStorageKey = 'forty-divine-chalkboard-notes';
+
+  const addChalkNote = (entry, save = false) => {
+    const item = document.createElement('li');
+    item.append(document.createTextNode(entry.message));
+    if (entry.author) {
+      const signature = document.createElement('small');
+      signature.textContent = `— ${entry.author}`;
+      item.append(signature);
+    }
+    if (save) {
+      let existing;
+      try {
+        existing = JSON.parse(localStorage.getItem(chalkStorageKey) || '[]');
+        if (!Array.isArray(existing)) throw new TypeError('Stored notes are not a list.');
+        localStorage.setItem(chalkStorageKey, JSON.stringify([entry, ...existing]));
+      } catch {
+        chalkStatus.textContent = 'This browser could not save the note. It has not been added to the board.';
+        return false;
+      }
+    }
+    chalkNotes.prepend(item);
+    chalkEmpty.hidden = true;
+    return true;
+  };
+
+  try {
+    const storedNotes = JSON.parse(localStorage.getItem(chalkStorageKey) || '[]');
+    if (!Array.isArray(storedNotes)) throw new TypeError('Stored notes are not a list.');
+    storedNotes.filter((entry) => entry && typeof entry.message === 'string').reverse().forEach((entry) => {
+      addChalkNote({
+        message: entry.message.slice(0, 240),
+        author: typeof entry.author === 'string' ? entry.author.slice(0, 60) : ''
+      });
+    });
+  } catch {
+    chalkStatus.textContent = 'Saved notes could not be loaded from this browser.';
+  }
+
+  chalkForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const text = chalkNote.value.trim();
+    if (!text) {
+      chalkStatus.textContent = 'Write a note before adding it.';
+    } else if (addChalkNote({ message: text }, true)) {
+      chalkForm.reset();
+      chalkStatus.textContent = 'Your note is saved on this browser’s chalkboard.';
+    }
+    chalkNote.focus();
+  });
+</script>
+</body>
+</html>
